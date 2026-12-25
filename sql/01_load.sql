@@ -1,5 +1,8 @@
 -- Two tables: where a rule comes from, and what it says.
-DROP TABLE IF EXISTS rules, sources;
+-- Everything lives in its own schema, so a rerun can't touch other tables.
+DROP SCHEMA IF EXISTS deduction_rules CASCADE;
+CREATE SCHEMA deduction_rules;
+SET search_path TO deduction_rules;
 
 CREATE TABLE sources (
   source_id    text PRIMARY KEY,
@@ -7,7 +10,8 @@ CREATE TABLE sources (
   title        text NOT NULL,
   version_date text NOT NULL,            -- YYYY-MM, or YYYY where no month is given
   source_type  text NOT NULL CHECK (source_type IN ('retailer', 'third_party')),
-  url          text NOT NULL
+  url          text NOT NULL,
+  link_opens   boolean NOT NULL          -- checked December 24, 2026
 );
 
 CREATE TABLE rules (

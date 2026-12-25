@@ -1,6 +1,5 @@
-source_id,publisher,title,version_date,source_type,url
-cvs_v8,CVS,"Supply Chain Performance Program Instructions, version 8",2026-10,retailer,https://www.cvssuppliers.com/content/dam/enterprise/cvs-suppliers/plan-documents/topics/CVS%20Supply%20Chain%20Performance%20Program%20Instructions.pdf
-kehe_pp,KeHE,Supplier Policies & Procedures,2025-11,retailer,https://us-east-1.graphassets.com/AaZQD68KNQ46abk6wQUdWz/cmox8mhkjb3ha07k5xeill5pr
-unfi_pg,UNFI,Supplier Policies & Guidelines,2024-12,retailer,https://unfinc.zendesk.com/hc/en-us/article_attachments/36312020410387
-kroger_mfg,Kroger,MFG Supplier Remittance & Claims Procedures,2022-07,retailer,https://www.thekrogerco.com/wp-content/uploads/2021/07/Supplier-How-To-Kroger-MFG-Invoicing-and-Claims-1.pdf
-sps_kehe,SPS Commerce,2025 KeHE Supplier Documentation Updates,2025,third_party,https://www.spscommerce.com/community/articles/2025-kehe-supplier-documentation-updates
+source_id,publisher,title,version_date,source_type,url,link_opens
+cvs_v8,CVS,"Supply Chain Performance Program Instructions, version 8",2026-10,retailer,https://www.cvssuppliers.com/content/dam/enterprise/cvs-suppliers/plan-documents/topics/CVS%20Supply%20Chain%20Performance%20Program%20Instructions.pdf,yes
+kehe_pp,KeHE,Supplier Policies & Procedures,2025-11,retailer,https://us-east-1.graphassets.com/AaZQD68KNQ46abk6wQUdWz/cmox8mhkjb3ha07k5xeill5pr,yes
+unfi_pg,UNFI,Supplier Policies & Guidelines,2024-12,retailer,https://unfinc.zendesk.com/hc/en-us/article_attachments/36312020410387,no
+sps_kehe,SPS Commerce,2025 KeHE Supplier Documentation Updates,2025,third_party,https://www.spscommerce.com/community/articles/2025-kehe-supplier-documentation-updates,yes

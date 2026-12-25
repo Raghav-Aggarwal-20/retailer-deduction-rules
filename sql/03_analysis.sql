@@ -1,3 +1,5 @@
+SET search_path TO deduction_rules;
+
 -- Change the date with: psql -v as_of=2027-01-31 ...
 \if :{?as_of}
 \else
@@ -18,7 +20,8 @@ ORDER BY GROUPING(retailer), COUNT(*) DESC, retailer;
 \echo '2. What each mismatch does to a dispute, and how good the evidence is'
 SELECT r.effect,
        COUNT(*) AS rules,
-       COUNT(*) FILTER (WHERE s.source_type = 'retailer') AS from_retailer,
+       COUNT(*) FILTER (WHERE s.source_type = 'retailer' AND s.link_opens) AS from_retailer,
+       COUNT(*) FILTER (WHERE s.source_type = 'retailer' AND NOT s.link_opens) AS retailer_link_dead,
        COUNT(*) FILTER (WHERE s.source_type = 'third_party') AS from_third_party
 FROM rules r
 JOIN sources s USING (source_id)

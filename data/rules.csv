@@ -8,7 +8,7 @@ CVS,Appointment Integrity charge,amount,$275 per occurrence,"$100, $275 or $500 
 CVS,On time in full codes,amount,"One OT code, 1.5% or 3%","FR and OT codes, 5% of non-compliant quantities",,,cvs_v8,p. 6-7,differs,valid_charge_disputed
 CVS,Small Parcel collect limit,amount,30 cases,15 cases,,,cvs_v8,p. 7,differs,valid_charge_disputed
 CVS,Packing List and Bill of Lading codes,amount,Not stated,"$100 per load, cannot be disputed",,,cvs_v8,"p. 7, 41",missing_in_guide,valid_charge_disputed
-CVS,ASN charge amounts,amount,"$100, $75, $50","$100, $75, $50",,,cvs_v8,p. 7,match,
+CVS,ASN charge unit,amount,Missing $100 per PO; late $75 and inaccurate $50 per shipment,"Missing $100, late $75, inaccurate $50, all per PO",,,cvs_v8,"p. 7, 34",differs,valid_charge_disputed
 KeHE,Dispute window,deadline,Not stated,"180 days from deduction, then waived",,180 days,kehe_pp,s. 4.4,missing_in_guide,late_dispute
 KeHE,PO form and support email,channel,vendorsupport@kehe.com,suppliersupport@kehe.com,,,kehe_pp,"p. 4, s. 5.2",differs,sent_to_wrong_place
 KeHE,Extra Performance fee,amount,"8%, maximum $500","8%, minimum $35, maximum $700",,,sps_kehe,Fee Schedule section,differs,valid_charge_disputed
@@ -21,6 +21,6 @@ UNFI,Dispute window,deadline,12 months from deduction,12 months from deduction,1
 UNFI,First PO payment,terms,60 days,60 days,,,unfi_pg,s. 7.A,match,
 UNFI,Fill rate rule,terms,"95%, two or more weeks in a row","95%, two or more weeks in a row",,,unfi_pg,s. 9.D,match,
 UNFI,Simplified Supplier fee,amount,2.5% of purchases,2.5% of eligible purchases,,,unfi_pg,s. 4.D,match,
-Kroger,Dispute window,deadline,180 days,180 days from deduction,180 days,180 days,kroger_mfg,p. 3,match,
+Kroger,Dispute window,deadline,180 days,,180 days,,,,no_public_source,
 Target,Dispute window,deadline,18 months,,18 months,,,,no_public_source,
 Walmart,Dispute window,deadline,Not stated,,,,,,no_public_source,

@@ -1,22 +1,22 @@
 1. How much of the guides still matches, by retailer
  retailer | rules | match | differs | missing | not_checked 
 ----------+-------+-------+---------+---------+-------------
- CVS      |    10 |     1 |       7 |       2 |           0
+ CVS      |    10 |     0 |       8 |       2 |           0
  KeHE     |     7 |     3 |       3 |       1 |           0
  UNFI     |     5 |     4 |       1 |       0 |           0
- Kroger   |     1 |     1 |       0 |       0 |           0
+ Kroger   |     1 |     0 |       0 |       0 |           1
  Target   |     1 |     0 |       0 |       0 |           1
  Walmart  |     1 |     0 |       0 |       0 |           1
- All      |    25 |     9 |      11 |       3 |           2
+ All      |    25 |     7 |      12 |       3 |           3
 (7 rows)
 
 2. What each mismatch does to a dispute, and how good the evidence is
-        effect         | rules | from_retailer | from_third_party 
------------------------+-------+---------------+------------------
- valid_charge_disputed |     6 |             5 |                1
- late_dispute          |     5 |             5 |                0
- sent_to_wrong_place   |     2 |             2 |                0
- wrong_charge_accepted |     1 |             0 |                1
+        effect         | rules | from_retailer | retailer_link_dead | from_third_party 
+-----------------------+-------+---------------+--------------------+------------------
+ valid_charge_disputed |     7 |             5 |                  1 |                1
+ late_dispute          |     5 |             5 |                  0 |                0
+ sent_to_wrong_place   |     2 |             2 |                  0 |                0
+ wrong_charge_accepted |     1 |             0 |                  0 |                1
 (4 rows)
 
 3. Oldest charge still open to dispute on 2026-12-24
@@ -25,11 +25,10 @@
  CVS      | Appointment Integrity dispute window | 2026-06-24      | 2026-11-09       |                 138
  CVS      | On Time dispute window               | 2026-09-25      | 2026-11-09       |                  45
  CVS      | Small Parcel dispute window          | 2026-09-25      | 2026-11-09       |                  45
- Kroger   | Dispute window                       | 2026-06-27      | 2026-06-27       |                   0
  UNFI     | Dispute window                       | 2025-12-24      | 2025-12-24       |                   0
  CVS      | ASN dispute window                   |                 | 2026-11-09       |                    
  KeHE     | Dispute window                       |                 | 2026-06-27       |                    
-(7 rows)
+(6 rows)
 
 4. UNFI 2% discount: is it valid for the day the invoice was paid?
  paid_on_day | method | valid_per_guide | valid_per_unfi 
@@ -40,13 +39,3 @@
 (3 rows)
 
 5. KeHE Extra Performance fee: guide limits and reported limits
- billed | per_guide | reported_now | looks_like_overcharge 
---------+-----------+--------------+-----------------------
-    200 |     16.00 |        35.00 |                 19.00
-   2000 |    160.00 |       160.00 |                  0.00
-   6250 |    500.00 |       500.00 |                  0.00
-   7500 |    500.00 |       600.00 |                100.00
-   8750 |    500.00 |       700.00 |                200.00
-  12000 |    500.00 |       700.00 |                200.00
-(6 rows)
-

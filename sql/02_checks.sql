@@ -1,3 +1,5 @@
+SET search_path TO deduction_rules;
+
 -- Data checks. Each count should be 0.
 \echo 'Data checks (0 = pass)'
 SELECT 'compared rule without a source and page' AS check_name, COUNT(*) AS failures
