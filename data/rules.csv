@@ -1,0 +1,26 @@
+retailer,rule,rule_type,guide_says,source_says,guide_window,source_window,source_id,source_ref,status,effect
+CVS,On Time dispute window,deadline,90 days from charge creation,45 calendar days from transmit date,90 days,45 days,cvs_v8,p. 41,differs,late_dispute
+CVS,Small Parcel dispute window,deadline,90 days from charge creation,45 calendar days from transmit date,90 days,45 days,cvs_v8,p. 41,differs,late_dispute
+CVS,ASN dispute window,deadline,Not stated,45 calendar days from transmit date,,45 days,cvs_v8,p. 41,missing_in_guide,late_dispute
+CVS,Appointment Integrity dispute window,deadline,6 months from deduction,45 calendar days from remittance,6 months,45 days,cvs_v8,p. 41,differs,late_dispute
+CVS,Appointment Integrity filing channel,channel,Traverse portal,"Email with CVS template, one month per email",,,cvs_v8,p. 47,differs,sent_to_wrong_place
+CVS,Appointment Integrity charge,amount,$275 per occurrence,"$100, $275 or $500 by type",,,cvs_v8,p. 7,differs,valid_charge_disputed
+CVS,On time in full codes,amount,"One OT code, 1.5% or 3%","FR and OT codes, 5% of non-compliant quantities",,,cvs_v8,p. 6-7,differs,valid_charge_disputed
+CVS,Small Parcel collect limit,amount,30 cases,15 cases,,,cvs_v8,p. 7,differs,valid_charge_disputed
+CVS,Packing List and Bill of Lading codes,amount,Not stated,"$100 per load, cannot be disputed",,,cvs_v8,"p. 7, 41",missing_in_guide,valid_charge_disputed
+CVS,ASN charge amounts,amount,"$100, $75, $50","$100, $75, $50",,,cvs_v8,p. 7,match,
+KeHE,Dispute window,deadline,Not stated,"180 days from deduction, then waived",,180 days,kehe_pp,s. 4.4,missing_in_guide,late_dispute
+KeHE,PO form and support email,channel,vendorsupport@kehe.com,suppliersupport@kehe.com,,,kehe_pp,"p. 4, s. 5.2",differs,sent_to_wrong_place
+KeHE,Extra Performance fee,amount,"8%, maximum $500","8%, minimum $35, maximum $700",,,sps_kehe,Fee Schedule section,differs,valid_charge_disputed
+KeHE,Product image fee,amount,$40 per SKU,Removed,,,sps_kehe,Fee Schedule section,differs,wrong_charge_accepted
+KeHE,Unloading report response,deadline,48 hours,48 hours,,,kehe_pp,s. 6.6,match,
+KeHE,Unsold new items,terms,Credit due through 6 months,Return accepted through 6 months,,,kehe_pp,s. 3.2,match,
+KeHE,First PO payment,terms,Held until sold through,Held until sold through,,,kehe_pp,s. 3.2,match,
+UNFI,2% cash discount,terms,Paid within 10 days,"Within 20 days by check, 25 by ACH, 10 by credit card",,,unfi_pg,s. 7.A,differs,valid_charge_disputed
+UNFI,Dispute window,deadline,12 months from deduction,12 months from deduction,12 months,12 months,unfi_pg,s. 7.B,match,
+UNFI,First PO payment,terms,60 days,60 days,,,unfi_pg,s. 7.A,match,
+UNFI,Fill rate rule,terms,"95%, two or more weeks in a row","95%, two or more weeks in a row",,,unfi_pg,s. 9.D,match,
+UNFI,Simplified Supplier fee,amount,2.5% of purchases,2.5% of eligible purchases,,,unfi_pg,s. 4.D,match,
+Kroger,Dispute window,deadline,180 days,180 days from deduction,180 days,180 days,kroger_mfg,p. 3,match,
+Target,Dispute window,deadline,18 months,,18 months,,,,no_public_source,
+Walmart,Dispute window,deadline,Not stated,,,,,,no_public_source,

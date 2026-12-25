@@ -1,0 +1,10 @@
+Data checks (0 = pass)
+                  check_name                   | failures 
+-----------------------------------------------+----------
+ compared rule without a source and page       |        0
+ mismatch without an effect, or match with one |        0
+ windows agree but rule is not marked match    |        0
+ windows differ but rule is marked match       |        0
+ source never used                             |        0
+(5 rows)
+
